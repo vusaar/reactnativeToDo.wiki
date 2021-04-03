@@ -3,10 +3,10 @@
 This is my first react native app. Its a simple Todo List App.
 
  The app can do the following
- * Create new todo task
- * Edit todo task
- * Delete todo task
- * Search for task  
+ * Create a new todo task
+ * Edit a  todo task
+ * Delete a todo task
+ * Search for tasks  
 
 # Video Demo
 [Video](https://res.cloudinary.com/du0idiszw/video/upload/c_scale,w_480/v1617465958/vidma_recorder_03042021_143509_xkcy9d.mp4)
